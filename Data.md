@@ -7,6 +7,7 @@ This is the place to document business terms along with their definitions.
 The data glossary is information designed to improve business understanding and use of data. 
 It captures the data owner and data steward for each term but also the data quality rules, and any potential users of that data would need to be wary of.
 
+
 # Dictionary
 Data dictionaries are more technical in nature and tend to be system specific with a link with business informations.
 The data model is part of the dictionary.
