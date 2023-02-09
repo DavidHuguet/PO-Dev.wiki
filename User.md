@@ -38,7 +38,7 @@ User,volunteer, id-ref<BR>
 ### Read 
  * PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver)
  * In the BI module, only the user id is used, but the name, surname, email, ... are not accessible
-### Update : change the value of the data
+### Update
 * PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver)
-### Delete : destruction of data
+### Delete
 * PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver), but Product Owners do not have the know-how to date
