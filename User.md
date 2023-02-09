@@ -41,4 +41,4 @@ User,volunteer, id-ref<BR>
 ### Update
 * PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver)
 ### Delete
-* PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver), but Product Owners do not have the know-how to date
+* PO : there is no administration screen, all actions are performed directly in the database with the tool (DBeaver), but (to date) Product Owners do not have the know-how
