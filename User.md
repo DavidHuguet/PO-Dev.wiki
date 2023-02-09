@@ -26,15 +26,10 @@ A data taxonomy is a classification of data into categories and subcategories. I
 Ex : Person, Healthcare
 ## Sensitivity
 - GDPR : name, surname, email
-
-Categories are used to organize data according to risk criteria. This allows for an advanced protection strategy for your most sensitive data. By knowing where your data is, you can reduce your exposure to leakage and meet compliance requirements.<BR>
-* Sensitive : Information about a data subject's racial or ethnic origin, political opinions, religious beliefs, trade union involvement, physical or mental health, sexuality, or details of criminal offences.
+If the opt-in is not checked, the account cannot be created. So all users have validated their consent at the date of account creation
 * Personal : Information that identifies a data subject, either directly or in combination with other data or information.
-* Confidential :  Business data that you use for accounting or other business purposes and do not wish to expose to other entities. This may include, for example, accounting entries.
-* Normal : General data that does not fall into the other categories.
 ## History
-Important events and facts that have changed the meaning or structure of the concept. A date accompanies each step.<BR>
-Ex : 2018-01 Concept creation, 2019-05 Add fields (email, ...), 2021-09 GDRP Revue
+2018-01 Concept creation
 ## Lineage
 Where the data is created, modified, used, deleted. Usefull to understand the data lifecycle and impact analysis.<BR> 
 Steps :
