@@ -51,14 +51,13 @@ River, stream, creek, brook<BR>
 Public data
 
 ## History
-Important events and facts that have changed the meaning or structure of the concept. A date accompanies each step.<BR>
-Ex : 2018-01 Concept creation, 2019-05 Add fields (email, ...), 2021-09 GDRP Revue
+Early 2021: First version of the river bases (only the information useful for the project was kept).
+
 ## Lineage
 Where the data is created, modified, used, deleted. Usefull to understand the data lifecycle and impact analysis.<BR> 
 Steps :
-* Created : creation of the data
-* Read : usage of data without change
-* Update : change the value of the data
-* Delete : destruction of data
+* Created : loaded in 2021 from an open data site
+* Read : ucampaign creation, BI
+* Update : never
+* Delete : never
 <BR>
-Ex : Created and Modified in AAA System, Accessed by BBB, Never Deleted 
