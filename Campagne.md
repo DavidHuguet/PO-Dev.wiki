@@ -29,23 +29,19 @@ tracking trace statement expedition
 * Riverside : left, right
 * Locomotion mode : kayak, walking, other
 * Enabled / Disabled. The disabled campaigns are
-* > bad GPS traces (due to smartphones in eco mode) 
+* > with bad GPS traces (due to smartphones in eco mode) 
 * > waste-free campaigns
 * > with a single GPS address (considered as the user's home address)
 
-## Sensitivity
-La localisation d'un utilisateur est soumise à RGPD.<BR>
-Les campagnes non localisées sur une rivière ne sont pas affichées sur la carto car considérées comme faites sur des adresses personnelles. 
+## Sensitivity 
 * Personal : Information that identifies a data subject, either directly or in combination with other data or information.
+* The location of a user is subject to RGPD.
+* The campaigns not located on a river are not displayed on the map because considered as made on personal addresses.They are nevertheless stored in base.
 ## History
-Early 21 : Création
-2023-03 Points sur les GDRP par le DPO et des CGU
+* Early 21 : Création
+* 2023-03 Points sur les GDRP par le DPO et des CGU
 ## Lineage
-Where the data is created, modified, used, deleted. Usefull to understand the data lifecycle and impact analysis.<BR> 
-Steps :
-* Created : la campagne est sauvegardée localement dans le téléphone puis sauvegardée en central (action Transférer)
+* Created : the campaign is saved locally in the phone and then saved centrally (Transfer action)
 * Read : BI
-* Update : BI (associations à rivière, pays, ...)
-* Delete : pas de suppression mais une fonction de fantomisation (disabled) existe, la rend non exploitable par la cartographie
-<BR>
-Ex : Created and Modified in AAA System, Accessed by BBB, Never Deleted 
+* Update : BI (river associations, countries, ...)
+* Delete : no deletion but a ghosting function (disabled) exists, makes it not usable by the mapping, cf Taxonomy
