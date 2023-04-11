@@ -9,14 +9,13 @@ The owner of the data indicated in the general conditions of use is: Florent Mar
 The client data steward is the project manager [plasticorigins@surfrider.eu](mailto:plasticorigins@surfrider.eu)<BR>
   
 ## Definition
-Une campagne est un suivi d'un tronçon (une berge) de rivière par un utilisateur avec l'objectif de collecter des données sur la présence de données échouées sur la berge étudiée (monitorée).<BR>
-Le tronçon  est le trajet entre le premier et le dernier trajectory point.
-Il n'y a pas de rapport entre le tronçon de campagne et le segment de rivière.
-La berge est un coté de la rivière : il y a la rive droite et la rive gauche. Le sens est détermineé par l'écoulement de l'eau. Dos à l'amont et face vers l'aval.
-Une campagne a une date de d&ébut et de fin.
-Un déchet (point trash) est caractérisé par sa position donnée GPS et sa date de collecte. 
-
-La table campaign.model est vide et ne semble servir à rien.
+A campaign is a tracking of a stretch (a bank) of river by a user with the objective of collecting data on the presence of stranded data on the monitored bank.<BR>
+The reach is the path between the first and last trajectory point. <BR>
+The bank is a side of the river: there is the right bank and the left bank. The direction is determined by the water flow. Back upstream and face downstream.<BR>
+A campaign has a start and end date.<BR>
+A waste (trash point) is characterized by its GPS position and its collection date. <BR>
+There is no relationship between the campaign reach and the river segment.<BR>
+The campaign.model table is empty and seems to serve no purpose.
 ## Acronyms-Synonyms-Abbreviations
 suivi trace relevé expé expédition 
 
