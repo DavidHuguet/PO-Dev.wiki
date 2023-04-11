@@ -17,24 +17,13 @@ A waste (trash point) is characterized by its GPS position and its collection da
 There is no relationship between the campaign reach and the river segment.<BR>
 The campaign.model table is empty and seems to serve no purpose.
 ## Acronyms-Synonyms-Abbreviations
-suivi trace relevé expé expédition 
+tracking trace statement expedition
 
 ## Taxonomy
-Campagnes manuelles : signalement manuel, l'utilisateur qui saisit l'endroit et la nature du dechet
-Catégories de dechet
-Anciennes
-11    unknown
-12    agriculturalFoodWaste
-13    bottles
-14    industrials
-15    fishHunting
-16    foodPackage
-17    householdItems
-18    unknown10
-Nouvelles
-19    Trash
-20    Bulky Trash
-21    Accumulation Zone
+* Ai Driven
+* > Manual campaigns: manual reporting, the user enters the location and the nature of the waste
+* >> Old natures : 11    unknown, 12    agriculturalFoodWaste, 13    bottles, 14    industrials, 15    fishHunting, 16    foodPackage, 17    householdItems, 18    unknown10
+* >> New natures : 19    Trash, 20    Bulky Trash, 21    Accumulation Zone
 
 Campagnes automatiques : en utilisant l'intelligence artificielle, en filmant une vidéo
 2    Insulating material
@@ -47,7 +36,7 @@ Campagnes automatiques : en utilisant l'intelligence artificielle, en filmant un
 9    Easily namable
 10    Unclear
 1    Sheet / tarp / plastic bag / fragment
-
+* Riverside : left, right
 Les catégories vont toutes persister.
 
 La campagne peut-être réalisée avec différents modes de déplacement : kayac, manuel, autre
