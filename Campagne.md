@@ -20,26 +20,16 @@ The campaign.model table is empty and seems to serve no purpose.
 tracking trace statement expedition
 
 ## Taxonomy
-* Ai Driven
-* > Manual campaigns: manual reporting, the user enters the location and the nature of the waste
+* Ai Driven / Manual
+* > Manual campaigns : manual reporting, the user enters the location and the nature of the waste
 * >> Old natures : 11    unknown, 12    agriculturalFoodWaste, 13    bottles, 14    industrials, 15    fishHunting, 16    foodPackage, 17    householdItems, 18    unknown10
 * >> New natures : 19    Trash, 20    Bulky Trash, 21    Accumulation Zone
-
-Campagnes automatiques : en utilisant l'intelligence artificielle, en filmant une vidéo
-2    Insulating material
-5    Drum
-3    Bottle-shaped
-4    Can-shaped
-6    Other packaging
-7    Tire
-8    Fishing net / cord
-9    Easily namable
-10    Unclear
-1    Sheet / tarp / plastic bag / fragment
+* >  automatic mode : AI Driven, using vidéo mode
+* >> Natures : 2    Insulating material, 5    Drum, 3    Bottle-shaped, 4    Can-shaped, 6    Other packaging, 7    Tire, 8    Fishing net / cord, 9    Easily namable, 10    Unclear, 1    Sheet / tarp / plastic bag / fragment
 * Riverside : left, right
-Les catégories vont toutes persister.
-
-La campagne peut-être réalisée avec différents modes de déplacement : kayac, manuel, autre
+<BR>
+The categories will all persist.
+* Locomotion mode : kayak, walking, other
 
 Disabled
 Les téléphones en mode économie génèrent de mauvaises traces GPS
