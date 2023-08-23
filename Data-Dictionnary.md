@@ -12,9 +12,12 @@ flowchart TD
     MobileApp-->|API|campaign
     ETL<-->campaign
     referential-->ETL
+    ETL-->bi
+    ETL-->logs
+    ETL<-->bi.temp
     label[(label)]
-   
-
+    bi-->IA
+    label-->IA
 ```
 
 ```mermaid
