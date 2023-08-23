@@ -5,28 +5,21 @@
 title: Schema BI
 ---
 erDiagram
-    CAMPAIGN ||--o{ TRAJECTORY_POINTS : reaches
-    CAMPAIGN {
-        uuid id
-    }
-    
-    TRAJECTORY_POINTS {
-        uuid id
-        uuid id_ref_campaign_fk
-    }
+    USER ||--o{ CAMPAIGN : makes
+    CAMPAIGN ||--o{ TRAJECTORY_POINT : reaches
     CAMPAIGN ||--o{ TRASH : identifies
-    TRASH {
-        uuid id
-        uuid id_ref_campaign_fk
-    }
-    CAMPAIGN_RIVER {
-        uuid id
-    }
-    TRAJECTORY_POINTS_RIVER {
-        uuid id
-    }
-    TRASH_RIVER {
-        uuid id
-    }
+    CAMPAIGN_RIVER }|..|{  CAMPAIGN : refers-to
+    CAMPAIGN_RIVER ||--o{ RIVER : inspects
+    TRASH_RIVER }|..|{  CAMPAIGN : xxx
+    TRASH_RIVER }|..|{  TRASH : xxx
+    TRASH_RIVER }|..|{  RIVER : xxx
+    TRASH_RIVER }|..|{  SEGMENT : xxx
+    TRAJECTORY_POINTS_RIVER }|..|{  TRAJECTORY_POINT : xxx
+   
+
+
+   
+
+
 
 ```
