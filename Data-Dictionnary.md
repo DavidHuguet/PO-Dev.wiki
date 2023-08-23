@@ -1,4 +1,21 @@
+```mermaid
+---
+title: Schemas
+---
+flowchart TD
+    campaign[(campaign)]
+    logs[(logs)]
+    bi[(bi)]
+    bi.temp[(bi.temp)]
+    referential[(referential)]
+ 
+    MobileApp-->|API|campaign
+    ETL<-->campaign
+    referential-->ETL
+    label[(label)]
+   
 
+```
 
 ```mermaid
 ---
