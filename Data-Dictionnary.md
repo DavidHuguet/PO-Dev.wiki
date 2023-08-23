@@ -15,7 +15,11 @@ erDiagram
     TRASH_RIVER }|..|{  RIVER : xxx
     TRASH_RIVER }|..|{  SEGMENT : xxx
     TRAJECTORY_POINTS_RIVER }|..|{  TRAJECTORY_POINT : xxx
-   
+    TRAJECTORY_POINTS_RIVER }|..|{  CAMPAIGN : xxx
+    TRAJECTORY_POINTS_RIVER }|..|{  RIVER : xxx
+    TRAJECTORY_POINTS_RIVER }|..|{  SEGMENT : xxx  
+    PIPELINES ||--o{ CAMPAIGN : computed
+    PIPELINE_TO_COMPUTE ||--o{ CAMPAIGN : will-compute
 
 
    
