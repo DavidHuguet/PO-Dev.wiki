@@ -2,10 +2,31 @@
 
 ```mermaid
 ---
-title: Order example
+title: Schema BI
 ---
 erDiagram
-    CUSTOMER ||--o{ ORDER : places
-    ORDER ||--|{ LINE-ITEM : contains
-    CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+    CAMPAIGN ||--o{ TRAJECTORY_POINTS : reaches
+    CAMPAIGN {
+        uuid id
+    }
+    
+    TRAJECTORY_POINTS {
+        uuid id
+        uuid id_ref_campaign_fk
+    }
+    CAMPAIGN ||--o{ TRASH : identifies
+    TRASH {
+        uuid id
+        uuid id_ref_campaign_fk
+    }
+    CAMPAIGN_RIVER {
+        uuid id
+    }
+    TRAJECTORY_POINTS_RIVER {
+        uuid id
+    }
+    TRASH_RIVER {
+        uuid id
+    }
+
 ```
