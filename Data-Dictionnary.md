@@ -45,4 +45,5 @@ erDiagram
 	 double distance  " precision"
 	 public-geometry the_geom  ""
 	}
+bi-trash_river }|--|{ bi-user : id_ref_user_fk
 ```
