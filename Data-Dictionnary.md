@@ -19,9 +19,3 @@ flowchart TD
     bi-->IA
     label-->IA
 ```
-
-```mermaid
----
-title: Schema bi
----
-```
