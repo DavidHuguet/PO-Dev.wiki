@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Schemas
+title: Schemas tutu
 ---
 flowchart TD
     campaign[(campaign)]
