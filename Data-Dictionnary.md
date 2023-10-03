@@ -22,7 +22,7 @@ flowchart TD
 
 ```mermaid
 ---
-title: toto
+title: Schema bi
 ---
 erDiagram
 	bi-campaign {
