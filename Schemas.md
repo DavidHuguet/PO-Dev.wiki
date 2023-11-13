@@ -2,18 +2,18 @@
 flowchart TD
     campaign[(Campaign)]
     logs[(logs)]
-    bi[(bi)]
-    bi.temp[(bi.temp)]
+    BI[(BI)]
+    BI.temp[(BI.temp)]
     referential[(referential)]
  
     MobileApp-->|API|campaign
     ETL<-->campaign
     referential-->ETL
-    ETL-->bi
+    ETL-->BI
     ETL-->logs
-    ETL<-->bi.temp
+    ETL<-->BI.temp
     label[(label)]
-    bi-->IA
+    BI-->IA
     label-->IA
 ```
 <BR>
