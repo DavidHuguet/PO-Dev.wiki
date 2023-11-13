@@ -18,3 +18,4 @@ flowchart TD
 ```
 <BR>
 <a href="https://github.com/DavidHuguet/PO-Dev/wiki/Physical%E2%80%90Model%E2%80%90Campaign">Campaign</a>
+<a href="https://github.com/DavidHuguet/PO-Dev/wiki/Physical%E2%80%90Model%E2%80%90Logs">Logs</a>
