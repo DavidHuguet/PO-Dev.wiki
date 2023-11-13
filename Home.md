@@ -3,6 +3,8 @@ Welcome to the PO-Dev wiki!
 This wiki is a "in progress" wiki for PO project.
 <BR>
 Starting by Data Glossary :
-<LI><a href="https://github.com/DavidHuguet/PO-Dev/wiki/Conceptual-User">User</a>
-<LI><a href="https://github.com/DavidHuguet/PO-Dev/wiki/Conceptual-River">River</a>
-<LI><a href="https://github.com/DavidHuguet/PO-Dev/wiki/Conceptual-Campaign">Campaign</a>
+<LI>Conceptual-User
+<LI>Conceptual-River
+<LI>Conceptual-Campaign
+<BR>
+Then have a look to the Physical description : Physical-Schemas
