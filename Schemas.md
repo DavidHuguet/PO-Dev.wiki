@@ -1,15 +1,18 @@
----
-title: Schema bi
----
-erDiagram
-	campaign-campaign {
-	 uuid id PK " DEFAULT public-uuid_generate_v4 NOT NULL"
-	 text locomotion  " NOT NULL"
-	 boolean isaidriven  ""
-	 text remark  ""
-	 uuid id_ref_user_fk FK ""
-	 text riverside  ""
-	 uuid id_ref_model_fk FK ""
-	 timestamp createdon  " without time zone"
-	 boolean has_been_computed  ""
-	}
+```mermaid
+flowchart TD
+    campaign[(campaign)]
+    logs[(logs)]
+    bi[(bi)]
+    bi.temp[(bi.temp)]
+    referential[(referential)]
+ 
+    MobileApp-->|API|campaign
+    ETL<-->campaign
+    referential-->ETL
+    ETL-->bi
+    ETL-->logs
+    ETL<-->bi.temp
+    label[(label)]
+    bi-->IA
+    label-->IA
+```
