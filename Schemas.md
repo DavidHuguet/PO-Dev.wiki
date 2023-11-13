@@ -1,6 +1,6 @@
 ```mermaid
 flowchart TD
-    campaign[(<a href="https://github.com/DavidHuguet/PO-Dev/wiki/Physical%E2%80%90Model%E2%80%90Campaign">Campaign</a>)]
+    campaign[(Campaign)]
     logs[(logs)]
     bi[(bi)]
     bi.temp[(bi.temp)]
